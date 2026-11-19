@@ -153,7 +153,7 @@ public class RobotContainer {
     // driveSubsystem));
 
     // POSITION PID NORMAL
-    controller
+    /*controller
         .y()
         .and(controller.leftBumper())
         .whileTrue(lift.setPositionMettersCommand(1.54, false));
@@ -168,7 +168,7 @@ public class RobotContainer {
     controller
         .a()
         .and(controller.leftBumper())
-        .whileTrue(lift.setPositionMettersCommand(0.0, false));
+        .whileTrue(lift.setPositionMettersCommand(0.0, false));*/
 
     /** USE MOTION MAGIC */
     controller
